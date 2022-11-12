@@ -1,1 +1,0 @@
-This is where to show how to wire up all the components inside the server box
