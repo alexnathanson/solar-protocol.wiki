@@ -7,7 +7,7 @@ Using solar power is all about timing. Solar panels produce electricity when sun
 The solar PV modules are available in a range of brands, sizes, and output capacity in some ways, the easiest part to source. Look for modules with all the necessary approvals (UL, CE, or CSA labeled) and a 25-year warranty on their power output. 
 
 # Solar Panel Mount
-typically aluminum, solar panel racks are mounting system to secure the modules.
+Typically made in aluminum, solar panel racks are mounting systems used to secure the modules.
 
 # Charge controller 
 ### It regulates the flow of electricity from modules to batteries
