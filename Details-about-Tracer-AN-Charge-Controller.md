@@ -8,4 +8,18 @@ Some of the most valuable pieces of real time data provided by the charge contro
 
 Enter table data
 
+| Left-aligned | Center-aligned | Right-aligned | Right-aligned |
+| :---         | :---           | :---          | :---          |
+| git status   | git status     | git status    | Right-aligned |
+| git diff     | git diff       | git diff      | Right-aligned |
+| git diff     | git diff       | git diff      | Right-aligned |
+| git diff     | git diff       | git diff      | Right-aligned |
+| git diff     | git diff       | git diff      | Right-aligned |
+| git diff     | git diff       | git diff      | Right-aligned |
+| git diff     | git diff       | git diff      | Right-aligned |
+| git diff     | git diff       | git diff      | Right-aligned |
+| git diff     | git diff       | git diff      | Right-aligned |
+| git diff     | git diff       | git diff      | Right-aligned |
+| git diff     | git diff       | git diff      | Right-aligned |
+
 For more information please check out the [charge controller manual](https://www.epever.com/wp-content/uploads/2021/05/Tracer-AN-SMS-EL-V1.0.pdf) & [modbus protocol and data](https://www.epever.com/wp-content/uploads/2021/05/Tracer-AN-SMS-EL-V1.0.pdf) ([other link](https://docplayer.net/36503229-Ls-b-series-protocol-modbus-register-address-list.html) to the same doc).
