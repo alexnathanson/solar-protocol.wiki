@@ -3,6 +3,8 @@ The Tracer-AN (10A~40A) series of charge controller adopts MPPT (Maximum Power P
 
 Place image of screen here
 
+
+
 # Real Time Data
 Some of the most valuable pieces of real time data provided by the charge controller are: 
 
