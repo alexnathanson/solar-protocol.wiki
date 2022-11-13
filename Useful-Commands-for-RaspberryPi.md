@@ -4,9 +4,9 @@ Here are some of the most common and useful commands during the installation pro
 
 | **Command** | **Description** | **Example** |
 | :---         | :---      | :---  |
-| command line   | The command line allows a user to navigate the filesystem and run built-in programs or custom scripts. In Unix, the command line interface is called Bash, and the shell prompt is the $. | `$ `   |
+| command line   | The command line allows a user to navigate the filesystem and run built-in programs or custom scripts. In Unix, the command line interface is called Bash, and the shell prompt is the $. | $   |
 | ifconfig  | Stands for "interface configuration." It is used to view and change the configuration of the network interfaces on your system. More details [here](https://www.computerhope.com/unix/uifconfi.htm). | ifconfig |
-| cd  | Stands for "interface configuration." It is used to view and change the configuration of the network interfaces on your system. More details [here](https://www.computerhope.com/unix/uifconfi.htm). | fff |
+| cd  | The shell command cd is used to move throughout the filesystem of a computer. It accepts a variety of arguments: | fff |
 | ls  | The shell command ls is used to list the contents of a directory. If no arguments are given, it will list the contents of the current working directory. | fff |
 | mkdir  | Stands for "interface configuration." It is used to view and change the configuration of the network interfaces on your system. More details [here](https://www.computerhope.com/unix/uifconfi.htm). | fff |
 | cp  | Stands for "interface configuration." It is used to view and change the configuration of the network interfaces on your system. More details [here](https://www.computerhope.com/unix/uifconfi.htm). | fff |
@@ -20,7 +20,7 @@ Here are some of the most common and useful commands during the installation pro
 | crontab   | Stands for "interface configuration." It is used to view and change the configuration of the network interfaces on your system. More details [here](https://www.computerhope.com/unix/uifconfi.htm). | fff |
 | sh   | Stands for "interface configuration." It is used to view and change the configuration of the network interfaces on your system. More details [here](https://www.computerhope.com/unix/uifconfi.htm). | fff |
 | exit   | Close the terminal window. | `exit` |
-| git pull   | git-pull fetches from and integrates with another repository or a local branch https://www.atlassian.com/git/tutorials/syncing/git-pull | <sub>cd /home/pi/solar-protocol <br> git pull</sub> |
+| git pull   | git-pull fetches from and integrates with another repository or a local branch https://www.atlassian.com/git/tutorials/syncing/git-pull | cd /home/pi/solar-protocol <br /> git pull |
 
 
 For a very complete command line reference by Operating System: https://ss64.com/	
