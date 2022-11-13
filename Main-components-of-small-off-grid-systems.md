@@ -1,5 +1,7 @@
 # PV 
 ### It produces electricity when exposed to light
+![Battery](https://github.com/alexnathanson/solar-protocol/blob/master/wikimg/panel.png)
+
 Photovoltaic means 'voltage from light' and refers to a solid-state semiconductor device, aka solar cell, that produces a potential difference (voltage) and current of electrons (electricity) when exposed to light. PV solar panels, or modules, are solar cells assembled between protective layers of glass and plastic and typically framed in aluminum. 
 
 Using solar power is all about timing. Solar panels produce electricity when sunlight is shining on them, usually between 11 am to 4 pm. They provide more power when the sunlight is more intense and not reduced by cloud cover. They will produce some on a cloudy day, too, but typically less than 10% of what they would on a sunny day. And of course, they don't produce at night.
@@ -11,11 +13,13 @@ Typically made in aluminum, solar panel racks are mounting systems used to secur
 
 # Charge controller 
 ### It regulates the flow of electricity from modules to batteries
+![Battery](https://github.com/alexnathanson/solar-protocol/blob/master/wikimg/controllersm.png)
+
 The primary function of a charge controller is to regulate the flow of electric current from the array of solar modules to the batteries. This ensures the batteries are correctly charged and prevents damage from over-charging. Charge controllers come in a range of capacities based on the voltage and current they can handle. A great feature to look for is high-voltage maximum power point tracking (MPPT). An MPPT charge controller can accept the input from the solar modules at high voltage and charge the batteries at an appropriate lower voltage, using an optimization algorithm to maximize the amount of power going to the battery bank.
 
 # Battery 
 ### It stores the electricity
-<img src="https://github.com/alexnathanson/solar-protocol/blob/master/wikimg/4.Battery.png" width="600">
+![Battery](https://github.com/alexnathanson/solar-protocol/blob/master/wikimg/batterysm.png)
 
 The two common types available are deep-cycle lead-acid batteries and lithium-ion batteries. Both types of batteries work well and provide dependable energy storage for off-grid solar power systems.
 
@@ -26,3 +30,5 @@ Lithium-ion batteries are lighter and smaller than lead-acid batteries. They are
 # Inverter 
 ### It converts direct current (DC) to alternating current ([AC](https://www.buildwithrise.com/stories/ac-dc-power)) suitable for home appliances
 PV modules and batteries produce electricity in the form of direct current (DC). This can charge devices that use DC, like phones, tablets, and battery maintenance chargers. You can get DC lighting and appliances for your off-grid place, especially at motorhomes and sailing boat shops. But the most commonly available and affordable appliances run on alternating current (AC), and the wiring for AC in a building is more standard for electricians. A highly efficient device called an inverter can convert DC from your batteries to AC for your house wiring. For home use, there are two basic kinds of inverters: micro-inverters and string inverters.
+
+-- Illustrations by Crystal Chen
