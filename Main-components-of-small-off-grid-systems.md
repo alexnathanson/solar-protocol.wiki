@@ -1,3 +1,5 @@
+For most DC-coupled off-grid systems it really comes down to four main components – solar panels, charger controller, inverter (if needed) and the battery bank. 
+
 # PV 
 ### It produces electricity when exposed to light
 ![Battery](https://github.com/alexnathanson/solar-protocol/blob/master/wikimg/panel.png)
