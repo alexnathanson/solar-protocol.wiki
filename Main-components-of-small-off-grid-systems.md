@@ -15,9 +15,11 @@ The primary function of a charge controller is to regulate the flow of electric 
 
 # Battery 
 ### It stores the electricity
+<img src="https://github.com/alexnathanson/solar-protocol/blob/master/wikimg/4.Battery.png" width="600">
+
 The two common types available are deep-cycle lead-acid batteries and lithium-ion batteries. Both types of batteries work well and provide dependable energy storage for off-grid solar power systems.
 
-Lead-acid batteries have been used for well over a century. They're relatively affordable and can provide plenty of electric currents. Lead-acid batteries last approximately ten years, or 1,500 cycles, providing they are well maintained and used as directed. They are large, heavy, and require periodic maintenance, such as refilling water in the cells. They contain a mix of a recycled and new lead, a toxic metal that must be recycled properly.
+Lead-acid batteries have been used for well over a century. They're relatively affordable and can provide plenty of electric currents. Lead-acid batteries last approximately ten years, or 1,500 cycles, providing they are well-maintained and used as directed. They are large, heavy, and require periodic maintenance, such as refilling water in the cells. They contain a mix of a recycled and new lead, a toxic metal that must be recycled properly.
 
 Lithium-ion batteries are lighter and smaller than lead-acid batteries. They are significantly higher in price to purchase than lead-acid batteries but require less maintenance, withstand deeper discharges, and last about 13 or more years, or 2000 cycles. Lithium-ion batteries are made from a mix of recycled and new lithium, a rare and reactive metal that must be recycled properly.
 
