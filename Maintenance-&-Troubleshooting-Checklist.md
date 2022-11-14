@@ -1,5 +1,3 @@
-STILL IN PROGRESS
-
 So, your server doesn’t seem to be running, what now? Here are some things to try to triage what might be going wrong: 
 
 # Hardware health check
