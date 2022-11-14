@@ -2,10 +2,12 @@ IN PROGRESS
 
 Here are some of the most common and useful commands during the installation process but also for routine maintenance. 
 
-| **Command** | **Description** | **Example** |
-| :---         | :---      | :---  |
-| command line   | The command line allows a user to navigate the filesystem and run built-in programs or custom scripts. In Unix, the command line interface is called Bash, and the shell prompt is the $. | $   |
-| ifconfig  | Stands for "interface configuration." It is used to view and change the configuration of the network interfaces on your system. More details [here](https://www.computerhope.com/unix/uifconfi.htm). | ifconfig |
+| **Command** | **Description & Example** |
+| :---         | :---      |
+| command line   | The command line allows a user to navigate the filesystem and run built-in programs or custom scripts. In Unix, the command line interface is called Bash, and the shell prompt is the $. <br> 
+`$`   |
+| ifconfig  | Stands for "interface configuration." It is used to view and change the configuration of the network interfaces on your system. More details [here](https://www.computerhope.com/unix/uifconfi.htm). <br> 
+ifconfig |
 | cd  | The shell command cd is used to move throughout the filesystem of a computer. It accepts a variety of arguments: | fff |
 | ls  | The shell command ls is used to list the contents of a directory. If no arguments are given, it will list the contents of the current working directory. | fff |
 | mkdir  | Stands for "interface configuration." It is used to view and change the configuration of the network interfaces on your system. More details [here](https://www.computerhope.com/unix/uifconfi.htm). | fff |
