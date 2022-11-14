@@ -1,5 +1,3 @@
-IN PROGRESS
-
 Here are some of the most common and useful commands during the installation process but also for routine maintenance. 
 
 | **Command** | **Description** |
