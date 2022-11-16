@@ -1,6 +1,6 @@
 ## CALL FOR PROJECTS FOR SOLAR PROTOCOL
 
-![image](wikimg/VI-Celestial-Objects-black1.png)
+![image](https://github.com/alexnathanson/solar-protocol/blob/2642b0389b2775922d94a4e601fb34803ac9a4d1/wikimg/VI-Celestial-Objects-black1.png)
 
 ### About Solar Protocol
 
