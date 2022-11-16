@@ -36,10 +36,10 @@ To learn more, see[ our guides](http://solarprotocol.net/guides.html) about deve
 
 We estimate we can provide the following support for several contributions in the following categories. These figures will vary depending on how many projects we choose to publish.
 
-* 000-1500 artist fee for the development of a new work
-* 00 exhibition fee for the exhibition of existing work  
-* 000 honorarium for a new text (2000-4000 words)
-* 00 honorarium for republishing an existing text.
+* $1000-1500 artist fee for the development of a new work
+* $200 exhibition fee for the exhibition of existing work  
+* $1000 honorarium for a new text (2000-4000 words)
+* $200 honorarium for republishing an existing text.
 
 We will provide editorial support for texts and development support to implement the online artworks on the Solar Protocol platform. 
 
