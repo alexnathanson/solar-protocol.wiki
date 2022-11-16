@@ -1,6 +1,6 @@
 CALL FOR PROJECTS FOR SOLAR PROTOCOL
 
-![](https://drive.google.com/file/d/1Mrc9aeU00rxnWzGiGVBBE6RFsiK8WZ92/view)
+![](https://drive.google.com/file/d/1Mrc9aeU00rxnWzGiGVBBE6RFsiK8WZ92/preview)
 
 About Solar Protocol
 
