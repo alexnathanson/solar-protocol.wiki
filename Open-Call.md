@@ -1,5 +1,7 @@
 ## CALL FOR PROJECTS FOR SOLAR PROTOCOL
 
+![image](wikimg/VI-Celestial-Objects-black1.png)
+
 ### About Solar Protocol
 
 Solar Protocol is an artwork in the form of a collaborative network of solar-powered web servers that collectively host a web platform, accessible at http://solarprotocol.net/. It is an experiment in community-run planetary-scale computing as well as functioning as a kind of virtual artist-run space.
@@ -34,10 +36,10 @@ To learn more, see[ our guides](http://solarprotocol.net/guides.html) about deve
 
 We estimate we can provide the following support for several contributions in the following categories. These figures will vary depending on how many projects we choose to publish.
 
-$1000-1500 artist fee for the development of a new work
-$200 exhibition fee for the exhibition of existing work  
-$1000 honorarium for a new text (2000-4000 words)
-$200 honorarium for republishing an existing text.
+* 000-1500 artist fee for the development of a new work
+* 00 exhibition fee for the exhibition of existing work  
+* 000 honorarium for a new text (2000-4000 words)
+* 00 honorarium for republishing an existing text.
 
 We will provide editorial support for texts and development support to implement the online artworks on the Solar Protocol platform. 
 
