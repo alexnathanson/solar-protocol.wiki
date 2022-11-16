@@ -45,19 +45,18 @@ We will provide editorial support for texts and development support to implement
 
 ### Timeline
 
-November 18th, 12.30–1.30pm. Q&A with Solar Protocol team about the open call: 
-Register for the Q & A at https://solarprotocol-opencall.eventbrite.com/ 
-December 4th: Submissions due via[ the application form.](https://docs.google.com/forms/d/e/1FAIpQLSfizPTThgc4z3XvqClf5foE2PD9mafyERwn1DjDEOA8Bz1tOQ/viewform?usp=sf_link) 
-December 12th: Awardees announced.
-February 3rd: Project delivery. 
-March 2023: Project launch.
-Week of March 6th: Online launch event with all participants.
+* November 18th, 12.30–1.30pm. Q&A with Solar Protocol team about the open call: Register for the Q & A at https://solarprotocol-opencall.eventbrite.com/ 
+* December 4th: Submissions due via[ the application form.](https://docs.google.com/forms/d/e/1FAIpQLSfizPTThgc4z3XvqClf5foE2PD9mafyERwn1DjDEOA8Bz1tOQ/viewform?usp=sf_link) 
+* December 12th: Awardees announced.
+* February 3rd: Project due. 
+* March 2023: Exhibition launch.
+* Week of March 6th: Online launch event with all participants.
 
 ### Deliverables:
 
-Attendance at kick off meeting
-Mid-project check, either via Zoom or email in early January.
-Attendance and presentation in final online launch event 
-If you are submitting an existing artwork, we will ask you to contribute a short text describing it, the rationale behind it or the process of its making. (250-400 words). 
+* Attendance at kick off meeting
+* Mid-project check, either via Zoom or email in early January.
+* Attendance and presentation in final online launch event 
+* If you are submitting an existing artwork, we will ask you to contribute a short text describing it, the rationale behind it or the process of its making. (250-400 words). 
 
 Applications due December 4th via [this form.](https://docs.google.com/forms/d/e/1FAIpQLSfizPTThgc4z3XvqClf5foE2PD9mafyERwn1DjDEOA8Bz1tOQ/viewform)
