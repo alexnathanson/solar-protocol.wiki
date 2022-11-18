@@ -12,7 +12,7 @@ We use the path of the sun and the weather conditions at each server location to
 
 The project also responds to the growing energy demands of the cloud and online media by advocating for and exploring what low carbon internet infrastructure and user experience (UX) design could look like. Although work on this project is ongoing, as a fully realized implementation of a distributed, community-owned web hosting system, powered by renewables, it currently provides solar-powered web hosting for stewards, powering several websites including sites for the Low Carbon Research Methods group at Trent University, and the Extinction Rebellion Solarpunk Storytelling Showcase. 
 
-You can read more about the project on the website, in this paper we wrote for the [LIMITS 2022 conference](https://computingwithinlimits.org/2022/papers/limits22-final-Brain.pdf), or you can explore the solar data produced by each server that is made available through the [project API](https://solarprotocol.net/api/v2). 
+You can read more about the project on the website, in this paper we wrote for the [LIMITS 2022 conference](https://computingwithinlimits.org/2022/papers/limits22-final-Brain.pdf), or you can explore the solar data produced by each server that is made available through the [project API](http://solarprotocol.net/api/v2). 
 
 ### What sort of projects and writing we want to support.
 
