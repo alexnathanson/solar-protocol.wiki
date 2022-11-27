@@ -29,7 +29,7 @@ These online works or texts should engage with one or more of the following them
 * **Politics of decentralized, DIY networks.**
 
 Projects must be html (+css and/or javascript) websites. They might respond to the energy data generated across the network that can be accessed via our API:[ http://solarprotocol.net/api/v2/](http://solarprotocol.net/api/v2/)
-To learn more, see[ our guides](http://solarprotocol.net/guides.html) about developing projects for the Solar Protocol platform, or attend our[ Q and A session on Friday November 18th 12.30–1.30EST.](https://solarprotocol-opencall.eventbrite.com/)
+To learn more, see[ our guides](http://solarprotocol.net/guides.html) about developing projects for the Solar Protocol platform, or watch a recording of the [ Q and A session held Friday November 18th 12.30–1.30EST.](https://www.youtube.com/watch?v=Hj3YxUD-p_A&list=PLQpxsvmda9UeMqfMBfZRR7Ie-1ksNWw8X)
 
 
 ### What sort of support can we provide?
