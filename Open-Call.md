@@ -45,7 +45,7 @@ We will provide editorial support for texts and development support to implement
 
 ### Timeline
 
-* November 18th, 12.30–1.30pm. Q&A with Solar Protocol team about the open call: Register for the Q & A at https://solarprotocol-opencall.eventbrite.com/ 
+* November 18th, 12.30–1.30pm. Q&A with Solar Protocol team about the open call. [See the recording here.](https://www.youtube.com/watch?v=Hj3YxUD-p_A&list=PLQpxsvmda9UeMqfMBfZRR7Ie-1ksNWw8X)
 * December 4th: Submissions due via[ the application form.](https://docs.google.com/forms/d/e/1FAIpQLSfizPTThgc4z3XvqClf5foE2PD9mafyERwn1DjDEOA8Bz1tOQ/viewform?usp=sf_link) 
 * December 12th: Awardees announced.
 * February 3rd: Project due. 
