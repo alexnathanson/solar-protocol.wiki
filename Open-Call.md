@@ -59,6 +59,6 @@ We will provide editorial support for texts and development support to implement
 * Attendance and presentation in final online launch event 
 * If you are submitting an existing artwork, we will ask you to contribute a short text describing it, the rationale behind it or the process of its making. (250-400 words). 
 
-Applications due December 4th via [this form.](https://docs.google.com/forms/d/e/1FAIpQLSfizPTThgc4z3XvqClf5foE2PD9mafyERwn1DjDEOA8Bz1tOQ/viewform)
+Applications due December 8th via [this form.](https://docs.google.com/forms/d/e/1FAIpQLSfizPTThgc4z3XvqClf5foE2PD9mafyERwn1DjDEOA8Bz1tOQ/viewform)
 
 Thanks to [Taeyoon Choi](http://taeyoonchoi.com/) for help with this call.
