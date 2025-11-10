@@ -2,7 +2,8 @@ For most DC-coupled off-grid systems it really comes down to four main component
 
 # PV 
 ### It produces electricity when exposed to light
-![Battery](https://github.com/alexnathanson/solar-protocol/blob/master/wikimg/panel.png)
+![Battery](https://github.com/alexnathanson/solar-protocol/blob/17bf2e020b7f5992ba648b61bbfd3f9b7c1dcf36/wikimg/panel.png
+)
 
 Photovoltaic means 'voltage from light' and refers to a solid-state semiconductor device, aka solar cell, that produces a potential difference (voltage) and current of electrons (electricity) when exposed to light. PV solar panels, or modules, are solar cells assembled between protective layers of glass and plastic and typically framed in aluminum. 
 
