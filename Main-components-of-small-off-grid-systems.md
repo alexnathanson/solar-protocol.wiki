@@ -16,13 +16,13 @@ Typically made in aluminum, solar panel racks are mounting systems used to secur
 
 # Charge controller 
 ### It regulates the flow of electricity from modules to batteries
-![Battery](https://github.com/alexnathanson/solar-protocol/blob/master/wikimg/controllersm.png)
+![Battery](https://github.com/alexnathanson/solar-protocol/blob/17bf2e020b7f5992ba648b61bbfd3f9b7c1dcf36/wikimg/controllersm.png)
 
 The primary function of a charge controller is to regulate the flow of electric current from the array of solar modules to the batteries. This ensures the batteries are correctly charged and prevents damage from over-charging. Charge controllers come in a range of capacities based on the voltage and current they can handle. A great feature to look for is high-voltage maximum power point tracking (MPPT). An MPPT charge controller can accept the input from the solar modules at high voltage and charge the batteries at an appropriate lower voltage, using an optimization algorithm to maximize the amount of power going to the battery bank.
 
 # Battery 
 ### It stores the electricity
-![Battery](https://github.com/alexnathanson/solar-protocol/blob/master/wikimg/batterysm.png)
+![Battery](https://github.com/alexnathanson/solar-protocol/blob/17bf2e020b7f5992ba648b61bbfd3f9b7c1dcf36/wikimg/batterysm.png)
 
 The two common types available are deep-cycle lead-acid batteries and lithium-ion batteries. Both types of batteries work well and provide dependable energy storage for off-grid solar power systems.
 
